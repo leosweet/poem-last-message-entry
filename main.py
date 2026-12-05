@@ -12,14 +12,15 @@ POEM = """Drafts (1)
 where your name used to be.
 
 I typed it once, then again —
-the sorry that sounded sorry,
+the sorry that sounded practiced,
 the joke that would have landed,
 the question I already knew
 the answer to. Each version
-a little braver, a little less true.
+a little braver, a little less true —
+the truest one the one I never sent.
 
 My thumb hovers over send
-the way it used to hover
+the way it used to rest
 over your shoulder in photographs:
 close enough to touch,
 too late to mean it.
